@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopEase - Premium CBD Oil 1000mg</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <div class="brand-logo me-2">
+            <div class="logo-circle bg-primary"></div>
+            <div class="logo-circle bg-info"></div>
+            <div class="logo-circle bg-success"></div>
+          </div>
+          <span class="fw-bold fs-4">ShopEase</span>
+        </a>
+        
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link text-primary fw-medium" href="#product">Product</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#quantity">Quantity</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#cart">Cart</a>
+            </li>
+          </ul>
+          <div class="d-flex align-items-center">
+            <button class="btn btn-outline-primary me-3 position-relative" id="cart-toggle">
+              <i class="fas fa-shopping-cart"></i>
+              <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="cart-count">0</span>
+            </button>
+            <div class="cart-total fw-bold text-primary" id="cart-total">$0.00</div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container my-5">
+      <!-- Product Section -->
+      <div class="row" id="product">
+        <!-- Product Images -->
+        <div class="col-lg-6 mb-4">
+          <div class="product-gallery">
+            <div class="main-image-container mb-3">
+              <img src="https://hips.hearstapps.com/hmg-prod/images/beautiful-composition-with-cannabis-royalty-free-image-1652890927.jpg?resize=1200:*" 
+                   alt="ShopEase Premium CBD Oil" 
+                   class="img-fluid rounded main-product-image" 
+                   id="main-image">
+            </div>
+            <div class="thumbnail-container d-flex gap-2">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCpEbpsFG4VfeTUUVfOsNlL0sWcdzZtj4HgA&s" 
+                   alt="CBD Oil Front View" 
+                   class="thumbnail-image active" 
+                   data-main="https://images.pexels.com/photos/7019001/pexels-photo-7019001.jpeg?auto=compress&cs=tinysrgb&w=800">
+              <img src="https://images.pexels.com/photos/6621449/pexels-photo-6621449.jpeg?auto=compress&cs=tinysrgb&w=200" 
+                   alt="CBD Oil with Hemp" 
+                   class="thumbnail-image" 
+                   data-main="https://images.pexels.com/photos/6621449/pexels-photo-6621449.jpeg?auto=compress&cs=tinysrgb&w=800">
+              <img src="https://images.pexels.com/photos/5938390/pexels-photo-5938390.jpeg?auto=compress&cs=tinysrgb&w=200" 
+                   alt="CBD Oil Ingredients" 
+                   class="thumbnail-image" 
+                   data-main="https://images.pexels.com/photos/5938390/pexels-photo-5938390.jpeg?auto=compress&cs=tinysrgb&w=800">
+              <img src="https://images.pexels.com/photos/7019036/pexels-photo-7019036.jpeg?auto=compress&cs=tinysrgb&w=200" 
+                   alt="CBD Oil Lifestyle" 
+                   class="thumbnail-image" 
+                   data-main="https://images.pexels.com/photos/7019036/pexels-photo-7019036.jpeg?auto=compress&cs=tinysrgb&w=800">
+              <img src="https://images.pexels.com/photos/5796928/pexels-photo-5796928.jpeg?auto=compress&cs=tinysrgb&w=200" 
+                   alt="CBD Oil Collection" 
+                   class="thumbnail-image" 
+                   data-main="https://images.pexels.com/photos/5796928/pexels-photo-5796928.jpeg?auto=compress&cs=tinysrgb&w=800">
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Details -->
+        <div class="col-lg-6">
+          <div class="product-details">
+            <h1 class="product-title mb-3">ShopEase Premium CBD Oil 1000mg</h1>
+            
+            <div class="product-rating mb-3">
+              <div class="stars">
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="far fa-star text-warning"></i>
+              </div>
+              <span class="rating-text text-muted ms-2">4.5 (368 reviews)</span>
+              <span class="sold-count text-muted ms-3">823 sold</span>
+            </div>
+
+            <div class="product-price mb-4">
+              <span class="current-price">$32.00</span>
+              <span class="original-price ms-2">$42.00</span>
+            </div>
+
+            <div class="product-description mb-4">
+              <p class="text-muted">Experience natural well-being with ShopEase Premium CBD Oil. Our 1000mg formula is crafted from organic hemp extract, designed to support balance and tranquility. Each bottle contains 30ml of pure, natural flavor CBD oil, meticulously tested for quality and purity. Ideal for daily use to enhance your overall wellness routine.</p>
+            </div>
+
+            <div class="product-features mb-4">
+              <div class="feature-item d-flex align-items-center mb-2">
+                <i class="fas fa-check-circle text-success me-2"></i>
+                <span>Free shipping on orders over $49 USD</span>
+              </div>
+              <div class="feature-item d-flex align-items-center">
+                <i class="fas fa-check-circle text-success me-2"></i>
+                <span>Free + easy returns</span>
+              </div>
+            </div>
+
+            <!-- Size Selector -->
+            <div class="size-selector mb-4">
+              <label class="form-label fw-medium">Choose size:</label>
+              <select class="form-select" id="size-selector" aria-label="Select size">
+                <option value="50ml">50 ML</option>
+                <option value="30ml">30 ML</option>
+                <option value="100ml">100 ML</option>
+              </select>
+            </div>
+
+            <!-- Quantity Selector -->
+            <div class="quantity-selector mb-4" id="quantity">
+              <label class="form-label fw-medium">Quantity:</label>
+              <div class="quantity-controls d-flex align-items-center">
+                <button class="btn btn-outline-secondary quantity-btn" id="decrease-qty" type="button" title="Decrease quantity">
+                  <i class="fas fa-minus"></i>
+                </button>
+                <input type="number" class="form-control text-center mx-2 quantity-input" id="quantity-input" value="1" min="1" max="150" style="width: 80px;">
+                <button class="btn btn-outline-secondary quantity-btn" id="increase-qty" type="button" title="Increase quantity">
+                  <i class="fas fa-plus"></i>
+                </button>
+                <span class="text-muted ms-3">(150 in stock)</span>
+              </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="product-actions d-flex gap-3 mb-4">
+              <button class="btn btn-outline-primary flex-fill" id="add-to-cart">
+                <i class="fas fa-shopping-cart me-2"></i>Add to Cart
+              </button>
+              <button class="btn btn-primary flex-fill">
+                <i class="fas fa-bolt me-2"></i>Checkout
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cart Summary Section -->
+      <div class="row mt-5" id="cart">
+        <div class="col-12">
+          <div class="cart-summary bg-light rounded p-4" id="cart-summary" style="display: none;">
+            <h3 class="mb-4">
+              <i class="fas fa-shopping-cart me-2"></i>
+              My Shopping Cart (<span id="cart-items-count">0</span> Items)
+            </h3>
+            
+            <div class="row">
+              <div class="col-lg-8">
+                <div class="cart-items" id="cart-items">
+                  <!-- Cart items will be dynamically added here -->
+                </div>
+              </div>
+              
+              <div class="col-lg-4">
+                <div class="payment-summary bg-white rounded p-4">
+                  <h5 class="mb-3">
+                    <i class="fas fa-credit-card me-2"></i>
+                    Payment Summary
+                  </h5>
+                  
+                  <div class="summary-row d-flex justify-content-between mb-2">
+                    <span>Subtotal:</span>
+                    <span id="subtotal">$0.00</span>
+                  </div>
+                  <div class="summary-row d-flex justify-content-between mb-2">
+                    <span>Discount:</span>
+                    <span id="discount" class="text-success">-$0.00</span>
+                  </div>
+                  <div class="summary-row d-flex justify-content-between mb-2">
+                    <span>Delivery Fee:</span>
+                    <span id="delivery-fee">$12.00</span>
+                  </div>
+                  <hr>
+                  <div class="summary-row d-flex justify-content-between mb-3 fw-bold fs-5">
+                    <span>Total:</span>
+                    <span id="final-total" class="text-primary">$0.00</span>
+                  </div>
+                  
+                  <button class="btn btn-primary w-100">
+                    <i class="fas fa-lock me-2"></i>
+                    Proceed to Payment
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Related Products -->
+      <div class="row mt-5">
+        <div class="col-12">
+          <h3 class="mb-4">Related Products</h3>
+          <div class="row">
+            <div class="col-lg-3 col-md-6 mb-4">
+              <div class="product-card h-100">
+                <img src="https://images.pexels.com/photos/7262954/pexels-photo-7262954.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Acne Treatment Cream" class="card-img-top">
+                <div class="card-body">
+                  <h6 class="card-title">ShopEase Acne Treatment Cream</h6>
+                  <p class="card-text text-muted small">Lavender Scent, 500mg</p>
+                  <div class="price-section">
+                    <span class="current-price">$32.00</span>
+                    <span class="original-price ms-2">$42.00</span>
+                  </div>
+                  <button class="btn btn-outline-primary btn-sm mt-2 w-100">
+                    <i class="fas fa-shopping-cart me-1"></i>Add to Cart
+                  </button>
+                </div>
+              </div>
+            </div>
+            
+            <div class="col-lg-3 col-md-6 mb-4">
+              <div class="product-card h-100">
+                <img src="https://images.pexels.com/photos/5946642/pexels-photo-5946642.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Pain Relief Cream" class="card-img-top">
+                <div class="card-body">
+                  <h6 class="card-title">ShopEase Pain Relief CBD Cream</h6>
+                  <p class="card-text text-muted small">Menthol Scent, 500mg</p>
+                  <div class="price-section">
+                    <span class="current-price">$22.00</span>
+                    <span class="original-price ms-2">$28.00</span>
+                  </div>
+                  <button class="btn btn-outline-primary btn-sm mt-2 w-100">
+                    <i class="fas fa-shopping-cart me-1"></i>Add to Cart
+                  </button>
+                </div>
+              </div>
+            </div>
+            
+            <div class="col-lg-3 col-md-6 mb-4">
+              <div class="product-card h-100">
+                <img src="https://images.pexels.com/photos/7262949/pexels-photo-7262949.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Daily Moisturizer" class="card-img-top">
+                <div class="card-body">
+                  <h6 class="card-title">ShopEase Daily Moisturizer</h6>
+                  <p class="card-text text-muted small">Hydrating & Non-greasy, 100ml</p>
+                  <div class="price-section">
+                    <span class="current-price">$48.00</span>
+                    <span class="original-price ms-2">$56.00</span>
+                  </div>
+                  <button class="btn btn-outline-primary btn-sm mt-2 w-100">
+                    <i class="fas fa-shopping-cart me-1"></i>Add to Cart
+                  </button>
+                </div>
+              </div>
+            </div>
+            
+            <div class="col-lg-3 col-md-6 mb-4">
+              <div class="product-card h-100">
+                <img src="https://images.pexels.com/photos/7262951/pexels-photo-7262951.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Night Repair Serum" class="card-img-top">
+                <div class="card-body">
+                  <h6 class="card-title">ShopEase Night Repair Serum</h6>
+                  <p class="card-text text-muted small">Rejuvenating Formula, 30ml</p>
+                  <div class="price-section">
+                    <span class="current-price">$18.00</span>
+                    <span class="original-price ms-2">$26.00</span>
+                  </div>
+                  <button class="btn btn-outline-primary btn-sm mt-2 w-100">
+                    <i class="fas fa-shopping-cart me-1"></i>Add to Cart
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
